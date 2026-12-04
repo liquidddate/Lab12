@@ -1,0 +1,2 @@
+class UniversalGravity:
+    G = 6.67428e-11
